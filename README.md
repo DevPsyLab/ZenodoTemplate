@@ -10,7 +10,7 @@ That way, a participant can't be linked across multiple data files from multiple
 
 https://github.com/DevPsyLab/ZenodoTemplate/blob/main/Analyses/Code%20to%20anonymize%20participant%20ID.R
 
-https://devpsylab.github.io/DataAnalysis/openScience.html#anonymizedID
+https://devpsylab.github.io/DataAnalysis/openScience.html#sec-anonymizedID
 
 # GitHub Repo for Manuscript
 
